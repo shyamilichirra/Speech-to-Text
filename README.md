@@ -1,22 +1,25 @@
 # Speech-to-Text
 
-A simple speech-to-text application that converts spoken language into written text.
+A simple web-based speech-to-text application that converts spoken language into written text.
 
 ## Features
 - Real-time transcription
-- Supports multiple languages
-- Easy-to-use interface
+- Supports multiple languages (English, Telugu, Hindi)
+- Continuous recognition until stopped
+- Simple and intuitive UI
 
 ## Usage
 1. Clone the repository.
-2. Open `http://127.0.0.1:5500/` in your browser.
-3. Click the mic button and start speaking.
+2. Open `index.html` in a compatible browser (Chrome or Edge).
+3. Select a language and click "Start Recognition".
+4. Speak into the mic, and your speech will be transcribed.
 
 ## Example
 - Speak: "Hello, how are you?"
-- Output: "Hello, how are you?"
+- Output: "Hello, how are you?" in the text area
 
 
-git clone <repo-url>
-cd speech-to-text
-# (add any specific install commands if needed)
+
+
+
+
